@@ -711,7 +711,7 @@
   "home": false,
   "opponent": "CSJ",
   "team": "BB Boys V",
-  "time": "19:00"
+  "time": null
  },
  "ce383888-d57d-4c44-8be2-443bd0d5790f": {
   "date": "2026-09-18",
@@ -760,7 +760,7 @@
   "home": false,
   "opponent": "CSJ",
   "team": "BB Girls V",
-  "time": null
+  "time": "17:30"
  },
  "db06d90a-d9c3-48dc-9e5a-6a675f61cf33": {
   "date": "2026-09-24",
