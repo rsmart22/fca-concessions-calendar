@@ -200,7 +200,7 @@
   "home": false,
   "opponent": "FACA",
   "team": "BB Boys V",
-  "time": "18:30"
+  "time": null
  },
  "37a379df-68dc-4cc1-b955-d63beb7af683": {
   "date": "2026-08-18",
@@ -277,7 +277,7 @@
   "home": false,
   "opponent": "FACA",
   "team": "BB Boys MS",
-  "time": null
+  "time": "17:30"
  },
  "4ac640fd-279e-4f16-8dc4-2a8a4ad3c772": {
   "date": "2027-01-15",
@@ -298,7 +298,7 @@
   "home": false,
   "opponent": "FACA",
   "team": "BB Girls MS",
-  "time": null
+  "time": "16:30"
  },
  "4f40080b-3645-4d7d-805d-a27616eefc33": {
   "date": "2026-09-17",
