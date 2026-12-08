@@ -221,7 +221,7 @@
   "home": false,
   "opponent": "NCA",
   "team": "BB Girls V",
-  "time": "18:30"
+  "time": null
  },
  "3b8d9700-add8-4b69-9f66-7282917806ea": {
   "date": "2026-09-15",
@@ -529,7 +529,7 @@
   "home": false,
   "opponent": "NCA",
   "team": "BB Boys V",
-  "time": "19:30"
+  "time": null
  },
  "99720e89-f071-499c-88f5-27344a55447f": {
   "date": "2026-12-15",
@@ -830,7 +830,7 @@
   "home": false,
   "opponent": "NCA",
   "team": "BB Boys MS",
-  "time": null
+  "time": "17:30"
  },
  "e6a44efb-4f94-420d-8640-4a5cccf99f61": {
   "date": "2027-01-21",
