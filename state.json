@@ -410,7 +410,7 @@
   "home": true,
   "opponent": "Fort White",
   "team": "BB Girls V",
-  "time": "18:30"
+  "time": null
  },
  "7c0f60d5-d28a-4714-9b5c-b211545a35a0": {
   "date": "2026-11-06",
@@ -501,7 +501,7 @@
   "home": true,
   "opponent": "JV Opponent",
   "team": "BB Girls MS",
-  "time": null
+  "time": "17:00"
  },
  "9181db9d-4bfd-4794-8cba-632725fb031b": {
   "date": "2026-11-20",
