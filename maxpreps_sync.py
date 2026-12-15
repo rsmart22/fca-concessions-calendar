@@ -98,10 +98,17 @@ def parse_schedule(html, team):
                 home = mm.group(1).lower().startswith("vs")
         # "vs" + "(Location: somewhere else)" = neutral-site game, not a home game
         loc = re.search(r"Location:\s*([^)]*)", row_text)
-        if home and loc and "first christian" not in loc.group(1).lower():
+        at_fchs = bool(loc and "first christian" in loc.group(1).lower())
+        if home and loc and not at_fchs:
+            home = False
+        # MaxPreps marks tournament games with "***". FCHS is listed as "vs" (the nominal home
+        # team) at out-of-town tournaments, so treat a *** game as away unless the row says
+        # the location is First Christian.
+        tournament = "***" in row_text
+        if home and tournament and not at_fchs:
             home = False
         games[cid] = {"team": team, "date": f"{y:04d}-{mo:02d}-{d:02d}",
-                      "time": time_str, "home": home, "opponent": opp}
+                      "time": time_str, "home": home, "opponent": opp, "tournament": tournament}
     return games
 
 
@@ -371,6 +378,8 @@ def build_team_ics(games, label):
         if g["team"] != label:
             continue
         where = "vs" if g["home"] else ("@" if g["home"] is False else "vs?")
+        if g.get("tournament") and not g["home"]:
+            where = "tournament vs"
         summary = f"{label} {where} {g['opponent']}" + ("" if g["time"] else " (time TBA)")
         out += ["BEGIN:VEVENT", f"UID:game-{cid}@maxpreps-sync", f"DTSTAMP:{now}"]
         if g["time"]:
@@ -380,7 +389,7 @@ def build_team_ics(games, label):
         else:
             d0 = datetime.strptime(g["date"], "%Y-%m-%d")
             out += [f"DTSTART;VALUE=DATE:{d0:%Y%m%d}", f"DTEND;VALUE=DATE:{d0 + timedelta(days=1):%Y%m%d}"]
-        loc = HOME_LOCATION if g["home"] else (f"Away at {g['opponent']}" if g["home"] is False else "")
+        loc = HOME_LOCATION if g["home"] else (("Tournament (see MaxPreps for site)" if g.get("tournament") else f"Away at {g['opponent']}") if g["home"] is False else "")
         out += [f"SUMMARY:{esc(summary)}", f"LOCATION:{esc(loc)}",
                 f"DESCRIPTION:{esc('Source: MaxPreps (auto-synced hourly)')}", "END:VEVENT"]
     out.append("END:VCALENDAR")
