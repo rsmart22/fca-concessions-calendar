@@ -332,7 +332,7 @@
   "home": false,
   "opponent": "FBCA",
   "team": "BB Girls V",
-  "time": "12:45",
+  "time": null,
   "tournament": true
  },
  "4f40080b-3645-4d7d-805d-a27616eefc33": {
@@ -508,7 +508,7 @@
   "home": false,
   "opponent": "FBCA",
   "team": "BB Boys V",
-  "time": null,
+  "time": "10:15",
   "tournament": true
  },
  "8608d585-df07-445a-8195-7309d9d9fcc6": {
