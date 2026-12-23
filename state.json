@@ -79,6 +79,14 @@
   "time": "19:00",
   "tournament": false
  },
+ "1aa816c0-7d5e-4d5f-bc7a-9683f582772f": {
+  "date": "2027-01-08",
+  "home": false,
+  "opponent": "JV Opponent",
+  "team": "BB Girls MS",
+  "time": "17:00",
+  "tournament": false
+ },
  "1b2e3a83-e32f-4b5a-8d36-383c36129697": {
   "date": "2026-11-09",
   "home": true,
@@ -478,14 +486,6 @@
   "team": "VB MS",
   "time": "16:00",
   "tournament": false
- },
- "8028901f-9320-4927-9edf-e7ef393924e1": {
-  "date": "2026-12-18",
-  "home": false,
-  "opponent": "Tournament Opponent",
-  "team": "BB Girls V",
-  "time": "20:00",
-  "tournament": true
  },
  "803831d7-bb08-4217-af56-0d4e284ed594": {
   "date": "2026-11-16",
